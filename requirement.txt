@@ -1,0 +1,19 @@
+# --- Core Data ---
+pandas
+numpy
+
+# --- Data Source ---
+vnstock
+
+# --- Analysis & Modeling ---
+statsmodels
+scipy
+
+# --- Visualization ---
+matplotlib
+seaborn
+plotly
+
+# --- Web App (Dashboard) ---
+dash
+dash-bootstrap-components
